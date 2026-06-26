@@ -4,22 +4,56 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>GIJAC WEB — IA, Automatización y Transformación Digital</title>
+    <title>
+        {{isset($title) ? $title : 'Desarrollo de Software, IA y Automatización Empresarial | GIJAC WEB'}}
+    </title>
+
     <meta name="description"
-        content="GIJAC WEB convierte los datos de tu empresa en productividad: IA, chatbots, WhatsApp Business, automatización con n8n, software a la medida y apps móviles.">
+        content="{{ isset($descripcion) ? $descripcion :
+        'Desarrollamos software a medida, páginas web, aplicaciones móviles, automatización con n8n, chatbots e inteligencia artificial para empresas. Solicita una asesoría.' }}">
     <meta name="theme-color" content="#050816">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="GIJAC WEB — IA, Automatización y Transformación Digital">
+    <meta property="og:site_name" content="GIJAC WEB">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:title"
+        content="Desarrollo de Software, IA y Automatización Empresarial | GIJAC WEB">
+
     <meta property="og:description"
-        content="Automatiza tu empresa con IA, chatbots, WhatsApp Business y n8n. Software, apps y procesos inteligentes.">
-    <meta property="og:image" content="img/logo.jpg">
+        content="Software a medida, páginas web, automatización con n8n, WhatsApp Business e inteligencia artificial para empresas.">
+
+    <meta property="og:image"
+        content="{{ asset('build/img/logo_mini.png') }}">
+
+    <meta property="og:url"
+        content="{{ url()->current() }}">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="GIJAC WEB — IA y Automatización Empresarial">
-    <meta name="twitter:description" content="Convertimos los datos de tu empresa en productividad real.">
+    <meta name="twitter:title"
+        content="Desarrollo de Software, IA y Automatización Empresarial">
+    <meta name="twitter:description"
+        content="Automatiza procesos, integra WhatsApp Business e implementa IA en tu empresa.">
+    <meta name="twitter:image"
+        content="{{ asset('build/img/logo_mini.png') }}">
+
+    <link rel="canonical" href="{{ url()->current() }}">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <meta name="keywords"
+        content="
+            desarrollo de software,
+            creacion de paginas web,
+            automatizacion empresarial,
+            n8n,
+            whatsapp business,
+            chatbot whatsapp,
+            inteligencia artificial,
+            aplicaciones moviles,
+            software a medida,
+            desarrollo web colombia,
+            transformacion digital
+        ">
 
     <link rel="shortcut icon" href="{{ asset('build/img/logo_mini.png') }}">
     <!-- CSRF Token -->
@@ -47,16 +81,23 @@
     <!-- JSON-LD -->
     @verbatim
         <script type="application/ld+json">
-        {
-            "@context":"https://schema.org",
-            "@type":"Organization",
-            "name":"GIJAC WEB",
-            "url":"https://gijac.com",
-            "logo":"img/logo.jpg",
-            "description":"Empresa de IA, automatización con n8n, WhatsApp Business, desarrollo de software y aplicaciones móviles.",
-            "sameAs":["https://wa.me/573171789584"]
-        }
-    </script>
+            {
+                "@context":"https://schema.org",
+                "@type":"Organization",
+                "@id":"https://gijac.com/#organization",
+                "name":"GIJAC WEB",
+                "url":"https://gijac.com",
+                "logo":"https://gijac.com/build/img/logo_mini.png",
+                "description":"Empresa especializada en desarrollo de software a medida, automatización empresarial, inteligencia artificial, chatbots, WhatsApp Business y n8n.",
+                "foundingLocation":{
+                    "@type":"Place",
+                    "name":"Cali, Colombia"
+                },
+                "sameAs":[
+                    "https://wa.me/573171789584"
+                ]
+            }
+        </script>
     @endverbatim
 </head>
 

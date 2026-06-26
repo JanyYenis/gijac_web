@@ -21,3 +21,12 @@ Route::get('/nosotros',  function () {
         return view('nosotros');
     })
     ->name('nosotros');
+
+use Spatie\Sitemap\SitemapGenerator;
+
+Route::get('/generar-sitemap', function () {
+    SitemapGenerator::create('https://gijac.com')
+        ->writeToFile(public_path('sitemap.xml'));
+
+    return 'Sitemap generado';
+});
