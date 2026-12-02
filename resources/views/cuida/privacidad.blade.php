@@ -3419,7 +3419,7 @@
                             <a href="{{ route('cuida.eliminacion-datos') }}" id="enlace-eliminacion-datos"
                                 title="Eliminación de datos">
                                 <svg class="icono" aria-hidden="true" focusable="false">
-                                    <use href="#i-documento"></use>
+                                    <use href="#i-papelera"></use>
                                 </svg>
                                 Eliminar datos
                             </a>
