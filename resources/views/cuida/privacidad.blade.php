@@ -3651,7 +3651,7 @@
         <div class="pie__superior">
           <div class="pie__marca">
             <img
-              src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdHVsb0xvZ28iPgogIDx0aXRsZSBpZD0idGl0dWxvTG9nbyI+TG9nb3RpcG8gZGUgQ1VJREE6IGRvcyBwZXJzb25hcyBhY29tcGHDscOhbmRvc2UgYmFqbyB1biBlc2N1ZG8gZGUgcHJvdGVjY2nDs24sIGNvbiB1biBtZWRpY2FtZW50byB5IG9uZGFzIGRlIHZvejwvdGl0bGU+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImdyYWRFc2N1ZG8iIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMjg3OEI5Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE3M0I1NyIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CgogIDwhLS0gRXNjdWRvOiBwcm90ZWNjacOzbiB5IHNlZ3VyaWRhZCAtLT4KICA8cGF0aCBkPSJNNDggNC41QzM5LjIgMTAuNiAyOC45IDE0LjIgMTkuNSAxNS40VjQyYzAgMTkuOCAxMS41IDM1IDI4LjUgNDMgMTctOCAyOC41LTIzLjIgMjguNS00M1YxNS40QzY3LjEgMTQuMiA1Ni44IDEwLjYgNDggNC41WiIgZmlsbD0idXJsKCNncmFkRXNjdWRvKSIvPgoKICA8IS0tIE9uZGFzIGRlIHZvejogY29tdW5pY2FjacOzbiAtLT4KICA8ZyBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiPgogICAgPHBhdGggZD0iTTM1IDI0YTEzLjUgMTMuNSAwIDAgMSAyNiAwIiBzdHJva2U9IiM1RUNGQkIiIHN0cm9rZS13aWR0aD0iMyIvPgogICAgPHBhdGggZD0iTTQwIDI4LjVhOCA4IDAgMCAxIDE2IDAiIHN0cm9rZT0iIzdGRTNEMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPC9nPgoKICA8IS0tIERvcyBwZXJzb25hczogYWNvbXBhw7FhbWllbnRvIGZhbWlsaWFyIC0tPgogIDxnIGZpbGw9IiNGRkZGRkYiPgogICAgPGNpcmNsZSBjeD0iMzQiIGN5PSI0MCIgcj0iNi41Ii8+CiAgICA8cGF0aCBkPSJNMjMgNjMuNWMwLTkuMiA0LjktMTQuOCAxMS0xNC44czExIDUuNiAxMSAxNC44WiIvPgogICAgPGNpcmNsZSBjeD0iNTciIGN5PSI0MyIgcj0iNS41Ii8+CiAgICA8cGF0aCBkPSJNNDYuNSA2My41YzAtNy40IDQuMS0xMS42IDEwLjUtMTEuNnMxMC41IDQuMiAxMC41IDExLjZaIi8+CiAgPC9nPgoKICA8IS0tIEzDrW5lYSBkZSBwdWxzbzogY3VpZGFkbyBkZSBsYSBzYWx1ZCAtLT4KICA8cGF0aCBkPSJNMjcgNzIuNWgxMGwzLTUuNSA0LjUgMTAuNSAzLTUuNWgxMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiM0NUI4NzkiIHN0cm9rZS13aWR0aD0iMy4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg=="
+              src="{{ asset('build/img/logo_cuida.png') }}"
               alt="Logotipo de CUIDA"
               width="52"
               height="52"
@@ -3669,7 +3669,7 @@
                 <p class="pie__enlaces-titulo">Enlaces</p>
               </li>
               <li>
-                <a href="index.html" aria-current="page">
+                <a href="{{ route('cuida.privacidad') }}" aria-current="page">
                   <svg class="icono" aria-hidden="true" focusable="false">
                     <use href="#i-escudo"></use>
                   </svg>
@@ -3678,22 +3678,14 @@
               </li>
               <li>
                 <a
-                  href="#inicio"
+                  href="{{ route('cuida.eliminacion-datos') }}"
                   id="enlace-terminos"
-                  title="Enlace pendiente de configurar"
+                  title="Eliminación de datos"
                 >
                   <svg class="icono" aria-hidden="true" focusable="false">
                     <use href="#i-documento"></use>
                   </svg>
-                  Términos y Condiciones
-                </a>
-              </li>
-              <li>
-                <a href="#s18">
-                  <svg class="icono" aria-hidden="true" focusable="false">
-                    <use href="#i-correo"></use>
-                  </svg>
-                  Contacto
+                  Eliminar datos
                 </a>
               </li>
             </ul>

@@ -98,3 +98,7 @@ Route::get('/google-callback', function () {
 Route::get('/cuida/politica-privacidad', function () {
     return view('cuida.privacidad');
 })->name('cuida.privacidad');
+
+Route::get('/cuida/eliminacion-datos', function () {
+    return view('cuida.eliminacion-datos');
+})->name('cuida.eliminacion-datos');
