@@ -102,3 +102,7 @@ Route::get('/cuida/politica-privacidad', function () {
 Route::get('/cuida/eliminacion-datos', function () {
     return view('cuida.eliminacion-datos');
 })->name('cuida.eliminacion-datos');
+
+Route::get('/cuida/terminos-condiciones', function () {
+    return view('cuida.terminos-condiciones');
+})->name('cuida.terminos-condiciones');
