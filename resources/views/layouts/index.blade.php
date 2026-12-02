@@ -121,7 +121,7 @@
                         <a class="nav-link" href="{{ url('/') }}#n8n">n8n</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="{{ url('/') }}}#ai">IA Empresarial</a>
+                        <a class="nav-link" href="{{ url('/') }}#ai">IA Empresarial</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="{{ url('/') }}#wa">WhatsApp</a>

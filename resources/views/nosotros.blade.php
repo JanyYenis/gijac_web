@@ -342,7 +342,7 @@
             <div class="d-flex flex-wrap justify-content-center gap-3" data-aos="zoom-in">
                 <a href="https://wa.me/573000000000" class="btn-gw-wa btn-xl"><i class="bi bi-whatsapp"></i> Hablar por
                     WhatsApp</a>
-                <a href="index.html#cta" class="btn-gw btn-xl">Solicitar asesoría <i class="bi bi-arrow-right"></i></a>
+                <a href="{{ url('/') }}#cta" class="btn-gw btn-xl">Solicitar asesoría <i class="bi bi-arrow-right"></i></a>
                 <a href="servicios.html" class="btn-gw btn-xl"
                     style="background:linear-gradient(90deg,#06B6D4,#3B82F6)">Conocer nuestros servicios</a>
             </div>
