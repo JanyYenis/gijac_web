@@ -95,6 +95,10 @@ Route::get('/google-callback', function () {
     return redirect(route('login'))->with('error', 'El usuario no se encuentra en nuestra base de datos.');
 });
 
+Route::get('/cuida', function () {
+    return view('cuida.index');
+})->name('cuida.index');
+
 Route::get('/cuida/politica-privacidad', function () {
     return view('cuida.privacidad');
 })->name('cuida.privacidad');

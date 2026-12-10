@@ -1617,12 +1617,12 @@
                 </span>
             </a>
             <div class="cabecera__acciones">
-                {{-- <a class="boton boton--claro" href="#inicio" id="boton-inicio">
-            <svg class="icono" aria-hidden="true" focusable="false">
-              <use href="#i-casa"></use>
-            </svg>
-            Volver al inicio
-          </a> --}}
+                <a class="boton boton--claro" href="{{ route('cuida.index') }}" id="boton-inicio">
+                    <svg class="icono" aria-hidden="true" focusable="false">
+                        <use href="#i-casa"></use>
+                    </svg>
+                    Volver al inicio
+                </a>
                 <button class="boton boton--primario" type="button" data-imprimir>
                     <svg class="icono" aria-hidden="true" focusable="false">
                         <use href="#i-impresora"></use>

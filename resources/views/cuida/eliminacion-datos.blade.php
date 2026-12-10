@@ -1398,8 +1398,8 @@
         }
 
         /* ==========================================================================
-   Componentes propios de la página de eliminación de cuenta
-   ========================================================================== */
+        Componentes propios de la página de eliminación de cuenta
+        ========================================================================== */
 
         /* ---------- Pasos del procedimiento ---------- */
         .pasos {
@@ -1760,6 +1760,12 @@
                 </span>
             </a>
             <div class="cabecera__acciones">
+                <a class="boton boton--claro" href="{{ route('cuida.index') }}" id="boton-inicio">
+                    <svg class="icono" aria-hidden="true" focusable="false">
+                        <use href="#i-casa"></use>
+                    </svg>
+                    Volver al inicio
+                </a>
                 <button class="boton boton--primario" type="button" data-imprimir>
                     <svg class="icono" aria-hidden="true" focusable="false">
                         <use href="#i-impresora"></use>

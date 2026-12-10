@@ -27,6 +27,10 @@ export default defineConfig({
                 {
                     src: 'resources/img/*',
                     dest: 'img'
+                },
+                {
+                    src: 'resources/archivos/*',
+                    dest: 'archivos'
                 }
             ]
         })
