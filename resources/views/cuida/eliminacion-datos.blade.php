@@ -15,6 +15,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="CUIDA">
     <meta property="og:title" content="Política de Eliminación de Cuenta y Datos Personales | CUIDA">
+    <meta property="og:image" content="{{ asset('build/img/logo_cuida.png') }}">
     <meta property="og:description"
         content="En CUIDA respetamos tu decisión. Aquí encontrarás los pasos para solicitar la eliminación de tu cuenta y conocer qué sucede con tu información personal.">
     <meta property="og:locale" content="es_CO">

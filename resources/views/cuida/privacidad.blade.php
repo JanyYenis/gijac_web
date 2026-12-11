@@ -17,6 +17,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="CUIDA" />
     <meta property="og:title" content="Política de Privacidad y Tratamiento de Datos Personales | CUIDA" />
+    <meta property="og:image" content="{{ asset('build/img/logo_cuida.png') }}">
     <meta property="og:description"
         content="En CUIDA protegemos tu información personal y trabajamos para que tus datos estén seguros mientras te acompañamos en el cuidado de tu bienestar." />
     <meta property="og:locale" content="es_CO" />

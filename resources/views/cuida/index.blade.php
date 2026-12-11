@@ -24,7 +24,7 @@
     <meta property="og:description"
         content="Descubre Cuida, la aplicación que te ayuda a organizar medicamentos, programar recordatorios y facilitar el acompañamiento de familiares y cuidadores.">
     <meta property="og:locale" content="es_CO">
-    <meta property="og:image" content="assets/familia-acompanada.jpg">
+    <meta property="og:image" content="{{ asset('build/img/logo_cuida.png') }}">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Cuida - Organiza tus medicamentos y cuida tu bienestar">
     <meta name="twitter:description"
